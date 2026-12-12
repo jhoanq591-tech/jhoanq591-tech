@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Alexander Quintanilla, Frontend Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#1a1530"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b9b2ee"/>
+      <stop offset="1" stop-color="#9187D8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.1" r="0.7">
+      <stop offset="0" stop-color="#9187D8" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#9187D8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="260" rx="10" fill="url(#bg)"/>
+  <rect width="900" height="260" rx="10" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="899" height="259" rx="10" fill="none" stroke="#9187D8" stroke-opacity="0.35"/>
+  <g font-family="'Fira Code','SF Mono',Menlo,monospace" fill="#9187D8" fill-opacity="0.55" font-size="18">
+    <text x="36" y="48">&lt;/&gt;</text>
+    <text x="840" y="48">{ }</text>
+    <text x="36" y="226">&lt;div&gt;</text>
+    <text x="826" y="226">/&gt;</text>
+  </g>
+  <g transform="translate(450 70)">
+    <rect x="-82" y="-14" width="164" height="26" rx="13" fill="#9187D8" fill-opacity="0.15" stroke="#9187D8" stroke-opacity="0.6"/>
+    <circle cx="-62" cy="0" r="4" fill="#7ee787"/>
+    <text x="-50" y="4" font-family="'Fira Code',Menlo,monospace" font-size="11" font-weight="600" fill="#c9d1d9" letter-spacing="1.5">OPEN TO WORK</text>
+  </g>
+  <text x="450" y="132" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="44" font-weight="800" letter-spacing="2" fill="url(#name)">ALEXANDER QUINTANILLA</text>
+  <text x="450" y="166" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" letter-spacing="4" fill="#c9d1d9">FRONTEND DEVELOPER · INTERFACES &amp; IA</text>
+  <text x="450" y="212" text-anchor="middle" font-family="'Fira Code',Menlo,monospace" font-size="13" fill="#8b949e">❯ construyendo<tspan fill="#9187D8">▍</tspan></text>
+</svg>
